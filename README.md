@@ -1,5 +1,8 @@
 # Fidgetnaya
 Basically an 3 key fidget that shows light when when we click the buttons. made using the seed studio XIAO-RP2040-DIP
-<img width="678" height="454" alt="image" src="https://github.com/user-attachments/assets/5e79cf4b-24ee-43e0-98e4-afd55adddb4d" />
-<img width="548" height="469" alt="image" src="https://github.com/user-attachments/assets/a0be4775-8930-4aba-9fc8-bf6ea39bc3c6" />
+
+<img width="1292" height="819" alt="image" src="https://github.com/user-attachments/assets/d5f4a2d4-18d1-49ab-945f-8454a10b9e83" />
+<img width="788" height="534" alt="image" src="https://github.com/user-attachments/assets/abdd627a-d2b2-4f70-ae33-69d1f1b38c5d" />
+
+
 
